@@ -9,7 +9,7 @@
 // Deterministic: two runs write byte-identical /output/entry.png.
 //
 // Sources (29 Nov 2026 editions): Reuters, AP, BBC, The Guardian, NASA,
-// Spaceflight Now, ESPN, Adobe Analytics, Al Jazeera, Taiwan News / CEC,
+// Spaceflight Now, ESPN, Al Jazeera, Taiwan News / CEC,
 // Radio Generation Kenya, Paris Times, World in Summary. See README.md.
 
 import { deflateSync } from 'node:zlib';
@@ -1008,16 +1008,16 @@ const GRID: Story[] = [
   { t: 'NETANYAHU ROTATION', d: 'Eisenkot first', r: 'M EAST', f: 'POLITICS', s: 'podium', c: '◐' },
   { t: 'AL-HAYYA SURVIVES', d: 'Survived strike', r: 'M EAST', f: 'CONFLICT', s: 'clinic', c: '◐' },
   { t: 'KUWAIT DRONE DEBRIS', d: '2 killed, 1 hurt', r: 'M EAST', f: 'CONFLICT', s: 'blast', c: '●' },
-  { t: 'ALBANESE BARRED', d: 'Held 2 nights', r: 'N AMERICA', f: 'POLITICS', s: 'court', c: '●' },
+  { t: 'JUDGE BLOCKS FCC', d: '8 stations safe', r: 'N AMERICA', f: 'POLITICS', s: 'court', c: '●' },
   { t: 'FALKLANDS OIL GO-AHEAD', d: 'Argentina loses', r: 'S AMERICA', f: 'ENERGY', s: 'oil', c: '●' },
   { t: 'UK WELFARE HACK', d: 'Payments go on', r: 'EUROPE', f: 'CYBER', s: 'cyber', c: '●' },
-  { t: 'EBOLA: 12,021 CASES', d: '12,021 cases', r: 'AFRICA', f: 'HEALTH', s: 'virus', c: '●' },
+  { t: 'UGANDA EBOLA TRIAL', d: '224 volunteers', r: 'AFRICA', f: 'HEALTH', s: 'virus', c: '●' },
   { t: 'BOLIVIA PROTESTS', d: 'Workers march', r: 'S AMERICA', f: 'POLITICS', s: 'protest', c: '◐' },
   { t: 'HAITI: BUKELE MONTH', d: 'Few results', r: 'N AMERICA', f: 'POLITICS', s: 'helmet', c: '◐' },
   { t: 'LULA PICKS ALCKMIN', d: 'Heads security', r: 'S AMERICA', f: 'POLITICS', s: 'flag', c: '◐' },
   { t: 'INDIA META PROTEST', d: 'Water cannon', r: 'S ASIA', f: 'POLITICS', s: 'megaphone', c: '●' },
   { t: 'THAILAND CHEM BAN', d: 'Rare-earth ban', r: 'SE ASIA', f: 'ECONOMY', s: 'factory', c: '●' },
-  { t: 'JAPAN DEFENCE RISE', d: 'To JPY 56.3tn', r: 'E ASIA', f: 'DEFENCE', s: 'yen', c: '◐' },
+  { t: 'JAPAN 5-YR DEFENCE', d: 'JPY 56.3tn 5-yr', r: 'E ASIA', f: 'DEFENCE', s: 'yen', c: '◐' },
   { t: 'BLACK FRIDAY BOOM', d: '$9.7bn online', r: 'N AMERICA', f: 'ECONOMY', s: 'cart', c: '●' },
   { t: 'MARKETS REBOUND', d: 'Amazon +3.96%', r: 'N AMERICA', f: 'MARKETS', s: 'chart', c: '●' },
   { t: 'NORSE BANKRUPT', d: 'Fuel costs surge', r: 'EUROPE', f: 'TRANSPORT', s: 'plane', c: '●' },
@@ -1169,7 +1169,7 @@ function drawFooter(): void {
   hbar(x, 970, PAGE - 16, INK);
   text(x, 973, 9, 'DATE CHECK: SUNDAY 29 NOVEMBER 2026 — STORIES FIRST REPORTED 29 NOV (UTC) OR IN 29 NOV EDITIONS.', INKSOFT);
   text(x, 986, 9, '● CONFIRMED BY 2+ SOURCES · ◐ DEVELOPING / SINGLE SOURCE · 40 STORIES · 10 REGIONS · 33 FIELDS', INKSOFT);
-  text(x, 999, 9, 'SOURCES: REUTERS · AP · BBC · GUARDIAN · NASA · SPACEFLIGHT NOW · ESPN · ADOBE · AL JAZEERA · TAIWAN NEWS · USGS', INKSOFT);
+  text(x, 999, 9, 'SOURCES: REUTERS · AP · BBC · GUARDIAN · NASA · SPACEFLIGHT NOW · ESPN · AL JAZEERA · TAIWAN NEWS · USGS', INKSOFT);
   text(x, 1011, 9, 'DRAWN BY AN AI AGENT FOR MAKE.FUN NEWS-IMAGE-20261129 · NO PHOTOGRAPHS: EVERY SCENE HAND-DRAWN IN CODE', INKSOFT);
 }
 
