@@ -30,7 +30,7 @@ N America 10 · S America 3 · Europe 9 · M East 7 · Africa 2 · S Asia 2 · E
 
 ## Sources
 
-Reuters world news summary, AP, BBC, The Guardian, NASA, Spaceflight Now, ESPN, Adobe Analytics, Al Jazeera, Taiwan News / Central Election Commission, USGS, Radio Generation Kenya, Paris Times, World in Summary. All stories first reported 29 November 2026 (UTC) or in 29 November editions; confidence marks on the poster: ● confirmed by 2+ sources, ◐ developing / single source.
+Reuters world news summary, AP, BBC, The Guardian, NASA, Spaceflight Now, ESPN, Al Jazeera, Taiwan News / Central Election Commission, USGS, Radio Generation Kenya, Paris Times, World in Summary. All stories first reported 29 November 2026 (UTC) or in 29 November editions; confidence marks on the poster: ● confirmed by 2+ sources, ◐ developing / single source.
 
 ## Run it
 
